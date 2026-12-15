@@ -96,6 +96,30 @@
       "savedAt": "2026-12-15",
       "summary": "كلود يبني ودجت مخصصة بالوصف، بيانات حية وتحديث كل 15-60 دقيقة، بيتا على الخطط المدفوعة.",
       "links": []
+    },
+    {
+      "id": "r007",
+      "title": "مهارة unslop تحسّن تصميم موقعك",
+      "owner": "سلمان الفارس",
+      "handle": "@salmanalfares00",
+      "url": "https://www.instagram.com/reel/DgcWZ4ntGCN/",
+      "savedAt": "2026-12-15",
+      "summary": "مهارة unslop تقرأ موقعك مثل المصمم وتطلع علامات التصميم المصنوع بالذكاء الاصطناعي، مثل الألوان البنفسجية والعناوين المكررة وأيقونات الإيموجي، ثم تصلحها وتعطي الموقع شكله الخاص بدل الشكل اللي الكل صار يعرفه.",
+      "important": "طريقها بالريل التعليق بكلمة «سكيل»، ولقيت رابطها المباشر. أمر التثبيت: npx skills add heydamir/unslop",
+      "links": [
+        {
+          "label": "مهارة unslop على GitHub",
+          "url": "https://github.com/heydamir/unslop"
+        },
+        {
+          "label": "ملف SKILL.md مباشرة",
+          "url": "https://raw.githubusercontent.com/heydamir/unslop/main/skills/unslop/SKILL.md"
+        },
+        {
+          "label": "تنزيل المهارة مضغوطة ZIP",
+          "url": "https://github.com/heydamir/unslop/archive/refs/heads/main.zip"
+        }
+      ]
     }
   ]
 }
