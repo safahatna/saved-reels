@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "updated": "2026-12-15",
+  "reels": [
+    {
+      "id": "r001",
+      "title": "خمس مكتبات أنيميشن جاهزة تحيي موقعك",
+      "owner": "سلمان الفارس",
+      "handle": "@salmanalfares00",
+      "url": "https://www.instagram.com/reel/Dc-5OG8iP37/",
+      "savedAt": "2026-12-15",
+      "summary": "إذا بنى لك الذكاء موقع مرتب لكن حسيته ميت، هذي خمس مكتبات أنيميشن جاهزة لمواقع React وTailwind: Magic UI وReact Bits (كل وحدة أكثر من 150 قطعة وحركة)، Aceternity وAnimata ممتازة للكروت وحركات النزول بالصفحة، وHover.dev لأزرار وتأثيرات تفاعلية.",
+      "important": "قال محمد رضا: هذا مو بس ينحفظ، لازم Muse نفسه يتعلم منه ويستخدم هالمكتبات بصفحاته.",
+      "links": [
+        {
+          "label": "Magic UI",
+          "url": "https://magicui.design"
+        },
+        {
+          "label": "React Bits",
+          "url": "https://www.reactbits.dev"
+        },
+        {
+          "label": "Aceternity UI",
+          "url": "https://ui.aceternity.com"
+        },
+        {
+          "label": "Animata",
+          "url": "https://animata.design"
+        },
+        {
+          "label": "Hover.dev",
+          "url": "https://www.hover.dev"
+        }
+      ]
+    },
+    {
+      "id": "r002",
+      "title": "موقع موشن كامل بالذكاء الاصطناعي بأقل من نصف ساعة",
+      "owner": "عبدالله",
+      "handle": "@abdallahkhraisatt",
+      "url": "https://www.instagram.com/reel/Da3J68stNnX/",
+      "savedAt": "2026-12-15",
+      "summary": "بناء موقع متحرك لمنتج آيس كريم: الصور بـ GPT Image والفيديو بـ Seedance 2.0 والدمج عبر Higgsfield MCP والبناء بـ Claude Fable 5، والعملية محفوظة كمهارة جاهزة.",
+      "note": "المهارة طريقها التعليق بكلمة skill عند صاحب الريل، ما فيه رابط مباشر بعد.",
+      "links": []
+    },
+    {
+      "id": "r003",
+      "title": "مهارات كلود من skills.sh",
+      "owner": "حسن عباس (جمي)",
+      "handle": "@7asan_jami",
+      "url": "https://www.instagram.com/reel/DgxeqcgBu43/",
+      "savedAt": "2026-12-15",
+      "summary": "تطوير كلود بإضافة مهارات جاهزة من موقع فيه حوالي 396 ألف مهارة.",
+      "links": [
+        {
+          "label": "skills.sh",
+          "url": "https://skills.sh"
+        }
+      ]
+    },
+    {
+      "id": "r004",
+      "title": "تطبيق LockSticky للملاحظات على شاشة القفل",
+      "url": "https://www.instagram.com/reel/Dg9Uy7_tq-G/",
+      "savedAt": "2026-12-15",
+      "summary": "ملاحظات لاصقة على شاشة القفل وساعة آبل، يشتغل على الآيباد، مجاني مع مشتريات داخلية.",
+      "links": [
+        {
+          "label": "LockSticky (آب ستور)",
+          "url": "https://apps.apple.com/us/app/locksticky-lockscreen-watch/id6795869168"
+        },
+        {
+          "label": "بديل أندرويد",
+          "url": "https://play.google.com/store/apps/details?id=com.fjsh.widgetmemo"
+        }
+      ]
+    },
+    {
+      "id": "r005",
+      "title": "الزجاج السائل Liquid Glass UI",
+      "owner": "Griffin Wooldridge",
+      "handle": "@griffinwooldridge1",
+      "url": "https://www.instagram.com/reel/Dg8UsUUBeDh/",
+      "savedAt": "2026-12-15",
+      "summary": "مكتبة مجانية لعناصر تحكم زجاجية بأسلوب آبل لمواقع React، التعليق بكلمة LIQUID يرسل الرابط.",
+      "links": []
+    },
+    {
+      "id": "r006",
+      "title": "ودجت كلود المخصصة",
+      "owner": "Griffin Wooldridge",
+      "handle": "@griffinwooldridge1",
+      "url": "https://www.instagram.com/reel/Dg9A3OCBDFi/",
+      "savedAt": "2026-12-15",
+      "summary": "كلود يبني ودجت مخصصة بالوصف، بيانات حية وتحديث كل 15-60 دقيقة، بيتا على الخطط المدفوعة.",
+      "links": []
+    }
+  ]
+}
