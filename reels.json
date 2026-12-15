@@ -202,6 +202,17 @@
           "url": "https://github.com/heydamir/unslop"
         }
       ]
+    },
+    {
+      "id": "r013",
+      "title": "Checklist أساسيات المشروع بعد Vibe Coding",
+      "owner": "محمد عمرو",
+      "handle": "@mohammedamrsamy",
+      "url": "https://www.instagram.com/reel/DgF3m0Di7xc/",
+      "savedAt": "2026-12-15",
+      "summary": "الذكاء سهّل كتابة الكود، بس الشغل ما خلص أول ما البرنامج اشتغل. كمّل Vibe Coding وخلي عينك على Architecture وScalability وAvailability وSecurity، هذي أساسيات المشروع مو إضافات لبعدين. ملف الـChecklist يُطلب بالتعليق بكلمة Checklist.",
+      "important": "علّقنا Checklist وبانتظار وصول الملف بالخاص.",
+      "links": []
     }
   ]
 }
