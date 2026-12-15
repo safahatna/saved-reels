@@ -3,188 +3,18 @@
   "updated": "2026-12-15",
   "reels": [
     {
-      "id": "r001",
-      "title": "خمس مكتبات أنيميشن جاهزة تحيي موقعك",
-      "owner": "سلمان الفارس",
-      "handle": "@salmanalfares00",
-      "url": "https://www.instagram.com/reel/Dc-5OG8iP37/",
+      "id": "r013",
+      "title": "Checklist أساسيات المشروع بعد Vibe Coding",
+      "owner": "محمد عمرو",
+      "handle": "@mohammedamrsamy",
+      "url": "https://www.instagram.com/reel/DgF3m0Di7xc/",
       "savedAt": "2026-12-15",
-      "summary": "إذا بنى لك الذكاء موقع مرتب لكن حسيته ميت، هذي خمس مكتبات أنيميشن جاهزة لمواقع React وTailwind: Magic UI وReact Bits (كل وحدة أكثر من 150 قطعة وحركة)، Aceternity وAnimata ممتازة للكروت وحركات النزول بالصفحة، وHover.dev لأزرار وتأثيرات تفاعلية.",
-      "important": "قال محمد رضا: هذا مو بس ينحفظ، لازم Muse نفسه يتعلم منه ويستخدم هالمكتبات بصفحاته.",
+      "summary": "الذكاء سهّل كتابة الكود، بس الشغل ما خلص أول ما البرنامج اشتغل. كمّل Vibe Coding وخلي عينك على Architecture وScalability وAvailability وSecurity، هذي أساسيات المشروع مو إضافات لبعدين. ملف الـChecklist يُطلب بالتعليق بكلمة Checklist.",
+      "important": "الملف: The-Vibe-Coding-Checklist-AR-EN.pdf",
       "links": [
         {
-          "label": "Magic UI",
-          "url": "https://magicui.design"
-        },
-        {
-          "label": "React Bits",
-          "url": "https://www.reactbits.dev"
-        },
-        {
-          "label": "Aceternity UI",
-          "url": "https://ui.aceternity.com"
-        },
-        {
-          "label": "Animata",
-          "url": "https://animata.design"
-        },
-        {
-          "label": "Hover.dev",
-          "url": "https://www.hover.dev"
-        }
-      ]
-    },
-    {
-      "id": "r002",
-      "title": "موقع موشن كامل بالذكاء الاصطناعي بأقل من نصف ساعة",
-      "owner": "عبدالله",
-      "handle": "@abdallahkhraisatt",
-      "url": "https://www.instagram.com/reel/Da3J68stNnX/",
-      "savedAt": "2026-12-15",
-      "summary": "بناء موقع متحرك لمنتج آيس كريم: الصور بـ GPT Image والفيديو بـ Seedance 2.0 والدمج عبر Higgsfield MCP والبناء بـ Claude Fable 5، والعملية محفوظة كمهارة جاهزة.",
-      "note": "المهارة طريقها التعليق بكلمة skill عند صاحب الريل، ما فيه رابط مباشر بعد.",
-      "links": []
-    },
-    {
-      "id": "r003",
-      "title": "مهارات كلود من skills.sh",
-      "owner": "حسن عباس (جمي)",
-      "handle": "@7asan_jami",
-      "url": "https://www.instagram.com/reel/DgxeqcgBu43/",
-      "savedAt": "2026-12-15",
-      "summary": "تطوير كلود بإضافة مهارات جاهزة من موقع فيه حوالي 396 ألف مهارة.",
-      "links": [
-        {
-          "label": "skills.sh",
-          "url": "https://skills.sh"
-        }
-      ]
-    },
-    {
-      "id": "r004",
-      "title": "تطبيق LockSticky للملاحظات على شاشة القفل",
-      "url": "https://www.instagram.com/reel/Dg9Uy7_tq-G/",
-      "savedAt": "2026-12-15",
-      "summary": "ملاحظات لاصقة على شاشة القفل وساعة آبل، يشتغل على الآيباد، مجاني مع مشتريات داخلية.",
-      "links": [
-        {
-          "label": "LockSticky (آب ستور)",
-          "url": "https://apps.apple.com/us/app/locksticky-lockscreen-watch/id6795869168"
-        },
-        {
-          "label": "بديل أندرويد",
-          "url": "https://play.google.com/store/apps/details?id=com.fjsh.widgetmemo"
-        }
-      ]
-    },
-    {
-      "id": "r005",
-      "title": "الزجاج السائل Liquid Glass UI",
-      "owner": "Griffin Wooldridge",
-      "handle": "@griffinwooldridge1",
-      "url": "https://www.instagram.com/reel/Dg8UsUUBeDh/",
-      "savedAt": "2026-12-15",
-      "summary": "مكتبة مجانية لعناصر تحكم زجاجية بأسلوب آبل لمواقع React، التعليق بكلمة LIQUID يرسل الرابط.",
-      "links": []
-    },
-    {
-      "id": "r006",
-      "title": "ودجت كلود المخصصة",
-      "owner": "Griffin Wooldridge",
-      "handle": "@griffinwooldridge1",
-      "url": "https://www.instagram.com/reel/Dg9A3OCBDFi/",
-      "savedAt": "2026-12-15",
-      "summary": "كلود يبني ودجت مخصصة بالوصف، بيانات حية وتحديث كل 15-60 دقيقة، بيتا على الخطط المدفوعة.",
-      "links": []
-    },
-    {
-      "id": "r007",
-      "title": "مهارة unslop تحسّن تصميم موقعك",
-      "owner": "سلمان الفارس",
-      "handle": "@salmanalfares00",
-      "url": "https://www.instagram.com/reel/DgcWZ4ntGCN/",
-      "savedAt": "2026-12-15",
-      "summary": "مهارة unslop تقرأ موقعك مثل المصمم وتطلع علامات التصميم المصنوع بالذكاء الاصطناعي، مثل الألوان البنفسجية والعناوين المكررة وأيقونات الإيموجي، ثم تصلحها وتعطي الموقع شكله الخاص بدل الشكل اللي الكل صار يعرفه.",
-      "important": "طريقها بالريل التعليق بكلمة «سكيل»، ولقيت رابطها المباشر. أمر التثبيت: npx skills add heydamir/unslop",
-      "links": [
-        {
-          "label": "مهارة unslop على GitHub",
-          "url": "https://github.com/heydamir/unslop"
-        },
-        {
-          "label": "ملف SKILL.md مباشرة",
-          "url": "https://raw.githubusercontent.com/heydamir/unslop/main/skills/unslop/SKILL.md"
-        },
-        {
-          "label": "تنزيل المهارة مضغوطة ZIP",
-          "url": "https://github.com/heydamir/unslop/archive/refs/heads/main.zip"
-        }
-      ]
-    },
-    {
-      "id": "r008",
-      "title": "ورشة مجانية: الحرية المالية من العملات الرقمية",
-      "owner": "د. أسعد رزق",
-      "handle": "@dr.assadrizq",
-      "url": "https://www.instagram.com/reel/DgZ6gUYRlWE/",
-      "savedAt": "2026-12-15",
-      "summary": "يتكلم عن مصاريفه الشهرية ٩٥ ألف ريال وحريته المالية من الكريبتو بعد ترك الطب، ويعلن عن ويبنار مجاني بالكامل يوم الأحد الساعة ٨ مساءً بتوقيت السعودية يشرح فيه أسرار المجال، والحجز من رابط البيو عشان يوصلك رابط البث.",
-      "links": [
-        {
-          "label": "رابط البيو (حجز مكالمة)",
-          "url": "https://rizqchallenge.com/vsl"
-        }
-      ],
-      "important": "الورشة: الأحد ٨ مساءً بتوقيت السعودية. الريل منشور 2026-12-01 فالأحد المقصود غالبًا 2026-12-06 وقد مرّ؛ رابط البيو الحالي صار لحجز مكالمة تأهيلية لأصحاب رؤوس أموال فوق ٢٠٠ ألف ريال."
-    },
-    {
-      "id": "r009",
-      "title": "١٩ مبدأ لتجربة المستخدم والأنيميشن في ٢٠ ثانية",
-      "owner": "Ben",
-      "handle": "@bendoescareer",
-      "url": "https://www.instagram.com/reel/Df7ehKURrLy/",
-      "savedAt": "2026-12-15",
-      "summary": "يعدد ١٩ مبدأ UX وأنيميشن بأمثلة قبل/بعد: المبالغة، الوعي بالمصدر، التدرج، السحق والتمدد، حد دوهرتي، قانون فيتس، قانون هيك، التوقيت تحت ٣٠٠ مللي ثانية، وقاعدة الذروة والنهاية، ويروّج لمهارة تصميم عنده بالبايو.",
-      "links": [
-        {
-          "label": "useamoeba.com",
-          "url": "https://useamoeba.com"
-        }
-      ]
-    },
-    {
-      "id": "r010",
-      "title": "أربع خطوات للكسب أونلاين والخروج من البطالة",
-      "owner": "يازان ياسر",
-      "handle": "@yazanyasser",
-      "url": "https://www.instagram.com/reel/DgNkylWstcx/",
-      "savedAt": "2026-12-15",
-      "summary": "يقول: إذا كنت عاطلًا وخايف من البطالة سوِّ هالأربع أمور بالتسلسل، والترتيب مهم جدًا ولا تتعلم شي قبل شي. أولًا: روح لـ Claude AI أو ChatGPT واسأله عن مهارات High Ticket غالية الشركات محتاجتها ومستعدة تدفع عليها ٢٠٠٠ إلى ١٠٠٠٠ ريال للمشروع الواحد، وتعلّم وحدة منها؛ التعلم ياخذ من ٦ شهور لسنة، والحياة صعبة وتحتاج سهر ليالي. ثانيًا: تعلّم بناء العروض، وينصح بكتاب هورموزي $100M Offers لأنه يعلمك كيف تعرض مهارتك بشكل بطل. ثالثًا: تعلّم المبيعات، ويقسم إنها أهم شي؛ لو مهارتك ممتازة والشركة تدفع ١٠٠٠ ريال على المشروع، بمعرفة المبيعات ممكن تدفع ١٠٠٠٠. وضرب مثال بخويه معلم إنجليزي يستلم ٨-٩ آلاف ريال شهريًا على الطفل الواحد مقابل كم ساعة بالأسبوع. رابعًا: إذا مهتم بالتسويق وكتابة إعلانات المبيعات والعمل الحر عمومًا، عندهم مجتمع مجاني ١٠٠٪ فيه خبرات ممتازة وهو موجود فيه، يتناقشون بكل هالمواضيع.",
-      "links": [
-        {
-          "label": "المجتمع المجاني على Skool",
-          "url": "https://www.skool.com/value-givers-1357/about"
-        }
-      ],
-      "important": "جدًا مهم عند محمد رضا. التسلسل: ١) مهارة High Ticket عبر Claude/ChatGPT (٦ شهور–سنة تعلم) ٢) بناء العروض بكتاب $100M Offers ٣) المبيعات ٤) مجتمع Skool المجاني."
-    },
-    {
-      "id": "r011",
-      "title": "أداة Desloppify تنظف كود تطبيقات الذكاء الاصطناعي",
-      "owner": "أ. جاسم الصلال",
-      "handle": "@jassemalsallal",
-      "url": "https://www.instagram.com/reel/DfRLuq0txQ9/",
-      "savedAt": "2026-12-15",
-      "summary": "التطبيقات المبنية بالذكاء ممكن تشتغل من برا وكودها من داخل مو نظيف. أداة Desloppify المجانية للاستخدام الشخصي تفحص المشروع كامل وتطلع الكود الميت والمكرر والمعقد، وتعطي درجة جودة وتعليمات إصلاح دقيقة ترجعها للوكيل مثل Claude أو Cursor أو Codex، وتدعم ٢٩ لغة برمجة. طريقها بالريل التعليق بكلمة «نظافة».",
-      "important": "أمر التثبيت: pip install desloppify ثم desloppify scan --path .",
-      "links": [
-        {
-          "label": "Desloppify على GitHub",
-          "url": "https://github.com/peteromallet/desloppify"
-        },
-        {
-          "label": "تنزيل الأداة مضغوطة ZIP",
-          "url": "https://github.com/peteromallet/desloppify/archive/refs/heads/main.zip"
+          "label": "تنزيل ملف الـChecklist PDF",
+          "url": "https://www.mediafire.com/file/vjagb87e0r82kop/The-Vibe-Coding-Checklist-AR-EN.pdf/file"
         }
       ]
     },
@@ -220,18 +50,188 @@
       ]
     },
     {
-      "id": "r013",
-      "title": "Checklist أساسيات المشروع بعد Vibe Coding",
-      "owner": "محمد عمرو",
-      "handle": "@mohammedamrsamy",
-      "url": "https://www.instagram.com/reel/DgF3m0Di7xc/",
+      "id": "r011",
+      "title": "أداة Desloppify تنظف كود تطبيقات الذكاء الاصطناعي",
+      "owner": "أ. جاسم الصلال",
+      "handle": "@jassemalsallal",
+      "url": "https://www.instagram.com/reel/DfRLuq0txQ9/",
       "savedAt": "2026-12-15",
-      "summary": "الذكاء سهّل كتابة الكود، بس الشغل ما خلص أول ما البرنامج اشتغل. كمّل Vibe Coding وخلي عينك على Architecture وScalability وAvailability وSecurity، هذي أساسيات المشروع مو إضافات لبعدين. ملف الـChecklist يُطلب بالتعليق بكلمة Checklist.",
-      "important": "الملف: The-Vibe-Coding-Checklist-AR-EN.pdf",
+      "summary": "التطبيقات المبنية بالذكاء ممكن تشتغل من برا وكودها من داخل مو نظيف. أداة Desloppify المجانية للاستخدام الشخصي تفحص المشروع كامل وتطلع الكود الميت والمكرر والمعقد، وتعطي درجة جودة وتعليمات إصلاح دقيقة ترجعها للوكيل مثل Claude أو Cursor أو Codex، وتدعم ٢٩ لغة برمجة. طريقها بالريل التعليق بكلمة «نظافة».",
+      "important": "أمر التثبيت: pip install desloppify ثم desloppify scan --path .",
       "links": [
         {
-          "label": "تنزيل ملف الـChecklist PDF",
-          "url": "https://www.mediafire.com/file/vjagb87e0r82kop/The-Vibe-Coding-Checklist-AR-EN.pdf/file"
+          "label": "Desloppify على GitHub",
+          "url": "https://github.com/peteromallet/desloppify"
+        },
+        {
+          "label": "تنزيل الأداة مضغوطة ZIP",
+          "url": "https://github.com/peteromallet/desloppify/archive/refs/heads/main.zip"
+        }
+      ]
+    },
+    {
+      "id": "r010",
+      "title": "أربع خطوات للكسب أونلاين والخروج من البطالة",
+      "owner": "يازان ياسر",
+      "handle": "@yazanyasser",
+      "url": "https://www.instagram.com/reel/DgNkylWstcx/",
+      "savedAt": "2026-12-15",
+      "summary": "يقول: إذا كنت عاطلًا وخايف من البطالة سوِّ هالأربع أمور بالتسلسل، والترتيب مهم جدًا ولا تتعلم شي قبل شي. أولًا: روح لـ Claude AI أو ChatGPT واسأله عن مهارات High Ticket غالية الشركات محتاجتها ومستعدة تدفع عليها ٢٠٠٠ إلى ١٠٠٠٠ ريال للمشروع الواحد، وتعلّم وحدة منها؛ التعلم ياخذ من ٦ شهور لسنة، والحياة صعبة وتحتاج سهر ليالي. ثانيًا: تعلّم بناء العروض، وينصح بكتاب هورموزي $100M Offers لأنه يعلمك كيف تعرض مهارتك بشكل بطل. ثالثًا: تعلّم المبيعات، ويقسم إنها أهم شي؛ لو مهارتك ممتازة والشركة تدفع ١٠٠٠ ريال على المشروع، بمعرفة المبيعات ممكن تدفع ١٠٠٠٠. وضرب مثال بخويه معلم إنجليزي يستلم ٨-٩ آلاف ريال شهريًا على الطفل الواحد مقابل كم ساعة بالأسبوع. رابعًا: إذا مهتم بالتسويق وكتابة إعلانات المبيعات والعمل الحر عمومًا، عندهم مجتمع مجاني ١٠٠٪ فيه خبرات ممتازة وهو موجود فيه، يتناقشون بكل هالمواضيع.",
+      "links": [
+        {
+          "label": "المجتمع المجاني على Skool",
+          "url": "https://www.skool.com/value-givers-1357/about"
+        }
+      ],
+      "important": "جدًا مهم عند محمد رضا. التسلسل: ١) مهارة High Ticket عبر Claude/ChatGPT (٦ شهور–سنة تعلم) ٢) بناء العروض بكتاب $100M Offers ٣) المبيعات ٤) مجتمع Skool المجاني."
+    },
+    {
+      "id": "r009",
+      "title": "١٩ مبدأ لتجربة المستخدم والأنيميشن في ٢٠ ثانية",
+      "owner": "Ben",
+      "handle": "@bendoescareer",
+      "url": "https://www.instagram.com/reel/Df7ehKURrLy/",
+      "savedAt": "2026-12-15",
+      "summary": "يعدد ١٩ مبدأ UX وأنيميشن بأمثلة قبل/بعد: المبالغة، الوعي بالمصدر، التدرج، السحق والتمدد، حد دوهرتي، قانون فيتس، قانون هيك، التوقيت تحت ٣٠٠ مللي ثانية، وقاعدة الذروة والنهاية، ويروّج لمهارة تصميم عنده بالبايو.",
+      "links": [
+        {
+          "label": "useamoeba.com",
+          "url": "https://useamoeba.com"
+        }
+      ]
+    },
+    {
+      "id": "r008",
+      "title": "ورشة مجانية: الحرية المالية من العملات الرقمية",
+      "owner": "د. أسعد رزق",
+      "handle": "@dr.assadrizq",
+      "url": "https://www.instagram.com/reel/DgZ6gUYRlWE/",
+      "savedAt": "2026-12-15",
+      "summary": "يتكلم عن مصاريفه الشهرية ٩٥ ألف ريال وحريته المالية من الكريبتو بعد ترك الطب، ويعلن عن ويبنار مجاني بالكامل يوم الأحد الساعة ٨ مساءً بتوقيت السعودية يشرح فيه أسرار المجال، والحجز من رابط البيو عشان يوصلك رابط البث.",
+      "links": [
+        {
+          "label": "رابط البيو (حجز مكالمة)",
+          "url": "https://rizqchallenge.com/vsl"
+        }
+      ],
+      "important": "الورشة: الأحد ٨ مساءً بتوقيت السعودية. الريل منشور 2026-12-01 فالأحد المقصود غالبًا 2026-12-06 وقد مرّ؛ رابط البيو الحالي صار لحجز مكالمة تأهيلية لأصحاب رؤوس أموال فوق ٢٠٠ ألف ريال."
+    },
+    {
+      "id": "r007",
+      "title": "مهارة unslop تحسّن تصميم موقعك",
+      "owner": "سلمان الفارس",
+      "handle": "@salmanalfares00",
+      "url": "https://www.instagram.com/reel/DgcWZ4ntGCN/",
+      "savedAt": "2026-12-15",
+      "summary": "مهارة unslop تقرأ موقعك مثل المصمم وتطلع علامات التصميم المصنوع بالذكاء الاصطناعي، مثل الألوان البنفسجية والعناوين المكررة وأيقونات الإيموجي، ثم تصلحها وتعطي الموقع شكله الخاص بدل الشكل اللي الكل صار يعرفه.",
+      "important": "طريقها بالريل التعليق بكلمة «سكيل»، ولقيت رابطها المباشر. أمر التثبيت: npx skills add heydamir/unslop",
+      "links": [
+        {
+          "label": "مهارة unslop على GitHub",
+          "url": "https://github.com/heydamir/unslop"
+        },
+        {
+          "label": "ملف SKILL.md مباشرة",
+          "url": "https://raw.githubusercontent.com/heydamir/unslop/main/skills/unslop/SKILL.md"
+        },
+        {
+          "label": "تنزيل المهارة مضغوطة ZIP",
+          "url": "https://github.com/heydamir/unslop/archive/refs/heads/main.zip"
+        }
+      ]
+    },
+    {
+      "id": "r006",
+      "title": "ودجت كلود المخصصة",
+      "owner": "Griffin Wooldridge",
+      "handle": "@griffinwooldridge1",
+      "url": "https://www.instagram.com/reel/Dg9A3OCBDFi/",
+      "savedAt": "2026-12-15",
+      "summary": "كلود يبني ودجت مخصصة بالوصف، بيانات حية وتحديث كل 15-60 دقيقة، بيتا على الخطط المدفوعة.",
+      "links": []
+    },
+    {
+      "id": "r005",
+      "title": "الزجاج السائل Liquid Glass UI",
+      "owner": "Griffin Wooldridge",
+      "handle": "@griffinwooldridge1",
+      "url": "https://www.instagram.com/reel/Dg8UsUUBeDh/",
+      "savedAt": "2026-12-15",
+      "summary": "مكتبة مجانية لعناصر تحكم زجاجية بأسلوب آبل لمواقع React، التعليق بكلمة LIQUID يرسل الرابط.",
+      "links": []
+    },
+    {
+      "id": "r004",
+      "title": "تطبيق LockSticky للملاحظات على شاشة القفل",
+      "url": "https://www.instagram.com/reel/Dg9Uy7_tq-G/",
+      "savedAt": "2026-12-15",
+      "summary": "ملاحظات لاصقة على شاشة القفل وساعة آبل، يشتغل على الآيباد، مجاني مع مشتريات داخلية.",
+      "links": [
+        {
+          "label": "LockSticky (آب ستور)",
+          "url": "https://apps.apple.com/us/app/locksticky-lockscreen-watch/id6795869168"
+        },
+        {
+          "label": "بديل أندرويد",
+          "url": "https://play.google.com/store/apps/details?id=com.fjsh.widgetmemo"
+        }
+      ]
+    },
+    {
+      "id": "r003",
+      "title": "مهارات كلود من skills.sh",
+      "owner": "حسن عباس (جمي)",
+      "handle": "@7asan_jami",
+      "url": "https://www.instagram.com/reel/DgxeqcgBu43/",
+      "savedAt": "2026-12-15",
+      "summary": "تطوير كلود بإضافة مهارات جاهزة من موقع فيه حوالي 396 ألف مهارة.",
+      "links": [
+        {
+          "label": "skills.sh",
+          "url": "https://skills.sh"
+        }
+      ]
+    },
+    {
+      "id": "r002",
+      "title": "موقع موشن كامل بالذكاء الاصطناعي بأقل من نصف ساعة",
+      "owner": "عبدالله",
+      "handle": "@abdallahkhraisatt",
+      "url": "https://www.instagram.com/reel/Da3J68stNnX/",
+      "savedAt": "2026-12-15",
+      "summary": "بناء موقع متحرك لمنتج آيس كريم: الصور بـ GPT Image والفيديو بـ Seedance 2.0 والدمج عبر Higgsfield MCP والبناء بـ Claude Fable 5، والعملية محفوظة كمهارة جاهزة.",
+      "note": "المهارة طريقها التعليق بكلمة skill عند صاحب الريل، ما فيه رابط مباشر بعد.",
+      "links": []
+    },
+    {
+      "id": "r001",
+      "title": "خمس مكتبات أنيميشن جاهزة تحيي موقعك",
+      "owner": "سلمان الفارس",
+      "handle": "@salmanalfares00",
+      "url": "https://www.instagram.com/reel/Dc-5OG8iP37/",
+      "savedAt": "2026-12-15",
+      "summary": "إذا بنى لك الذكاء موقع مرتب لكن حسيته ميت، هذي خمس مكتبات أنيميشن جاهزة لمواقع React وTailwind: Magic UI وReact Bits (كل وحدة أكثر من 150 قطعة وحركة)، Aceternity وAnimata ممتازة للكروت وحركات النزول بالصفحة، وHover.dev لأزرار وتأثيرات تفاعلية.",
+      "important": "قال محمد رضا: هذا مو بس ينحفظ، لازم Muse نفسه يتعلم منه ويستخدم هالمكتبات بصفحاته.",
+      "links": [
+        {
+          "label": "Magic UI",
+          "url": "https://magicui.design"
+        },
+        {
+          "label": "React Bits",
+          "url": "https://www.reactbits.dev"
+        },
+        {
+          "label": "Aceternity UI",
+          "url": "https://ui.aceternity.com"
+        },
+        {
+          "label": "Animata",
+          "url": "https://animata.design"
+        },
+        {
+          "label": "Hover.dev",
+          "url": "https://www.hover.dev"
         }
       ]
     }
