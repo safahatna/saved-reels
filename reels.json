@@ -167,6 +167,26 @@
         }
       ],
       "important": "جدًا مهم عند محمد رضا. التسلسل: ١) مهارة High Ticket عبر Claude/ChatGPT (٦ شهور–سنة تعلم) ٢) بناء العروض بكتاب $100M Offers ٣) المبيعات ٤) مجتمع Skool المجاني."
+    },
+    {
+      "id": "r011",
+      "title": "أداة Desloppify تنظف كود تطبيقات الذكاء الاصطناعي",
+      "owner": "أ. جاسم الصلال",
+      "handle": "@jassemalsallal",
+      "url": "https://www.instagram.com/reel/DfRLuq0txQ9/",
+      "savedAt": "2026-12-15",
+      "summary": "التطبيقات المبنية بالذكاء ممكن تشتغل من برا وكودها من داخل مو نظيف. أداة Desloppify المجانية للاستخدام الشخصي تفحص المشروع كامل وتطلع الكود الميت والمكرر والمعقد، وتعطي درجة جودة وتعليمات إصلاح دقيقة ترجعها للوكيل مثل Claude أو Cursor أو Codex، وتدعم ٢٩ لغة برمجة. طريقها بالريل التعليق بكلمة «نظافة».",
+      "important": "أمر التثبيت: pip install desloppify ثم desloppify scan --path .",
+      "links": [
+        {
+          "label": "Desloppify على GitHub",
+          "url": "https://github.com/peteromallet/desloppify"
+        },
+        {
+          "label": "تنزيل الأداة مضغوطة ZIP",
+          "url": "https://github.com/peteromallet/desloppify/archive/refs/heads/main.zip"
+        }
+      ]
     }
   ]
 }
