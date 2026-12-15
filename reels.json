@@ -187,6 +187,21 @@
           "url": "https://github.com/peteromallet/desloppify/archive/refs/heads/main.zip"
         }
       ]
+    },
+    {
+      "id": "r012",
+      "title": "خمس أدوات مجانية تخلي Claude يصمم مثل المحترفين",
+      "owner": "عمر الحمايدة",
+      "handle": "@omar.alhamaydeh",
+      "url": "https://www.instagram.com/reel/DghqLZQzck9/",
+      "savedAt": "2026-12-15",
+      "summary": "خمس أدوات مجانية تعطي Claude قدرة تصميم مواقع احترافية بدون شكل الذكاء المعروف: Hallmark بخمسين ثيم جاهز، وHairline بعشر قواعد لرسوم خطية تتحرك مع الماوس، وAstryx من Meta بأكثر من ١٣ ألف مكوّن، و21st Dev MCP بأكثر من ١٢ ألف قالب ومكوّن، وUnslop اللي يحلل مشروعك ويشيل شكل الذكاء ويعيد بناء الشاشات. طريق الروابط بالريل التعليق بكلمة CLAUDE.",
+      "links": [
+        {
+          "label": "مهارة unslop على GitHub",
+          "url": "https://github.com/heydamir/unslop"
+        }
+      ]
     }
   ]
 }
