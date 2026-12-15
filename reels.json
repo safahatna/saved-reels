@@ -198,6 +198,22 @@
       "summary": "خمس أدوات مجانية تعطي Claude قدرة تصميم مواقع احترافية بدون شكل الذكاء المعروف: Hallmark بخمسين ثيم جاهز، وHairline بعشر قواعد لرسوم خطية تتحرك مع الماوس، وAstryx من Meta بأكثر من ١٣ ألف مكوّن، و21st Dev MCP بأكثر من ١٢ ألف قالب ومكوّن، وUnslop اللي يحلل مشروعك ويشيل شكل الذكاء ويعيد بناء الشاشات. طريق الروابط بالريل التعليق بكلمة CLAUDE.",
       "links": [
         {
+          "label": "Hallmark على GitHub",
+          "url": "https://github.com/Nutlope/hallmark"
+        },
+        {
+          "label": "Hairline على GitHub",
+          "url": "https://github.com/lucasmarkes/hairline"
+        },
+        {
+          "label": "Astryx من Meta على GitHub",
+          "url": "https://github.com/meta/astryx"
+        },
+        {
+          "label": "21st Dev MCP",
+          "url": "https://21st.dev/mcp"
+        },
+        {
           "label": "مهارة unslop على GitHub",
           "url": "https://github.com/heydamir/unslop"
         }
