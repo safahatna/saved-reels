@@ -3,6 +3,29 @@
   "updated": "2026-12-16",
   "reels": [
     {
+      "id": "r018",
+      "title": "برومبت ومهارة anti-koshary لتنظيف كود الـ Vibe Coding",
+      "owner": "Abdelrahman Ismail | AI",
+      "handle": "@ismail9k",
+      "url": "https://www.instagram.com/reel/Dgx1OIGIeC1/",
+      "savedAt": "2026-12-16",
+      "summary": "إذا صار كودك طبق كشري من إضافة فيتشر فوق فيتشر بالذكاء الاصطناعي، وقّف واعمل Refactoring: إعادة ترتيب الكود دون إضافة فيتشر أو تغيير وظيفته، بشيل المكرر وتوحيد المنطق وتقسيم الملفات الكبيرة. الريل يعرض برومبت جاهز يخلي الـ AI يمسح المشروع ويطلع تقرير بالمشاكل دون تغيير، وبعد موافقتك يصلحها وحدة وحدة. البرومبت يُطلب بتعليق 9k، وتطوّر لاحقًا لمهارة anti-koshary مفتوحة المصدر بمرحلتين: Pass 1 تقرير فقط، وPass 2 إصلاح بعد الموافقة. التثبيت: npx skills add ismail9k/skills@anti-koshary",
+      "links": [
+        {
+          "label": "مهارة anti-koshary على GitHub",
+          "url": "https://github.com/ismail9k/skills"
+        },
+        {
+          "label": "صفحة المهارة",
+          "url": "https://skillmd.com/skills/ismail9k/anti-koshary"
+        },
+        {
+          "label": "تنزيل المستودع ZIP",
+          "url": "https://github.com/ismail9k/skills/archive/refs/heads/main.zip"
+        }
+      ]
+    },
+    {
       "id": "r017",
       "title": "تصميم NEXORA AI لوكلاء ذكاء اصطناعي",
       "owner": "Tamal Adhikary",
