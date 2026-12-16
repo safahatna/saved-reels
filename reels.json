@@ -3,6 +3,21 @@
   "updated": "2026-12-16",
   "reels": [
     {
+      "id": "r017",
+      "title": "تصميم NEXORA AI لوكلاء ذكاء اصطناعي",
+      "owner": "Tamal Adhikary",
+      "handle": "@tamal215529",
+      "url": "https://www.instagram.com/p/DgXst_QGvKL/",
+      "savedAt": "2026-12-16",
+      "summary": "تصميم واجهة تطبيق NEXORA AI: فريق وكلاء ذكاء اصطناعي شخصي، أتمتة مهام، إدارة تقويم ومساعدون مخصصون بتجربة استخدام عصرية. التصميم أعيد بناؤه كـ UI kit بفلتر مع كود مصدري (شاشات تسجيل وإعداد الوكلاء).",
+      "links": [
+        {
+          "label": "NEXORA AI UI Kit مع الكود",
+          "url": "https://labs.zeepalm.com/kits/nexora-ai-agents-onboarding?from=fcl"
+        }
+      ]
+    },
+    {
       "id": "r016",
       "title": "Kimi K3.1 Pro مجانًا عبر NVIDIA",
       "owner": "المستشار / أ. جاسم الصلال",
