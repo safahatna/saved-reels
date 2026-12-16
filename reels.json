@@ -3,6 +3,25 @@
   "updated": "2026-12-16",
   "reels": [
     {
+      "id": "r015",
+      "title": "مهارة find-skills تجد لك أفضل مهارات كلود",
+      "owner": "Zaid Alsaleh",
+      "handle": "",
+      "url": "https://www.instagram.com/reel/De7lW6goTFp/",
+      "savedAt": "2026-12-16",
+      "summary": "مهندس في Vercel بنى مهارة find-skills: قاعدة بيانات ضخمة بأفضل مهارات كلود بالعالم (قال الريل قرابة ٧٠٠ ألف مهارة وأكثر من ٣ ملايين تثبيت). لما تشتغل على مشروع تبحث المهارة فيها وتختار المهارات المناسبة لمشروعك وتنزّلها وتضبطها بإعداداتك. التثبيت: npx skills add https://github.com/vercel-labs/skills --skill find-skills",
+      "links": [
+        {
+          "label": "صفحة المهارة على skills.sh",
+          "url": "https://skills.sh/vercel-labs/skills/find-skills"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vercel-labs/skills"
+        }
+      ]
+    },
+    {
       "id": "r014",
       "title": "برنامج الشركات الناشئة من Anthropic: كلود مجانًا",
       "owner": "محمّد الحكيم",
