@@ -3,6 +3,21 @@
   "updated": "2026-12-16",
   "reels": [
     {
+      "id": "r016",
+      "title": "Kimi K3.1 Pro مجانًا عبر NVIDIA",
+      "owner": "المستشار / أ. جاسم الصلال",
+      "handle": "@jassemalsallal",
+      "url": "https://www.instagram.com/reel/DfbhLAVt40F/",
+      "savedAt": "2026-12-16",
+      "summary": "إنفيديا تعطيك نموذج Kimi K3.1 Pro من Moonshot AI مجانًا بالكامل عبر بنيتها السحابية (API) بدون اشتراك. النموذج قوي بتحليل السياقات الطويلة (مليون توكن) والبرمجة المعقدة. الطريقة: حساب مجاني في build.nvidia.com ثم Generate API Key من صفحة النموذج، والاستدعاء متوافق مع OpenAI على https://integrate.api.nvidia.com/v1 باسم moonshotai/kimi-k3.1-pro. ملاحظة: الوصول تجريبي للاختبار والتقييم لا للإنتاج، وبحدود استخدام.",
+      "links": [
+        {
+          "label": "صفحة النموذج في NVIDIA Build",
+          "url": "https://build.nvidia.com/moonshotai/kimi-k3_1-pro"
+        }
+      ]
+    },
+    {
       "id": "r015",
       "title": "مهارة find-skills تجد لك أفضل مهارات كلود",
       "owner": "Zaid Alsaleh",
