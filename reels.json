@@ -1,7 +1,30 @@
 {
   "version": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-19",
   "reels": [
+    {
+      "id": "r019",
+      "title": "Happy Wan على Higgsfield: فيديو 4K من تصوير آيفون عادي",
+      "owner": "Bad Decisions Studio",
+      "handle": "@badxstudio",
+      "url": "https://www.instagram.com/reel/DhF983eo-HI/",
+      "savedAt": "2026-12-19",
+      "summary": "طريقة تحويل تصوير آيفون بإضاءة سيئة إلى لقطات سينمائية واقعية: اربط Claude بـ Higgsfield عبر MCP فيكتب Claude البرومبتات ويولّد Higgsfield الفيديو بنموذج Happy Wan، مع تغيير الخلفية وزاوية الكاميرا وبقاء الشخص ثابتًا. تحقق: Happy Wan نموذج علي بابا على Higgsfield، مقاطع 2-45 ثانية بصوت متزامن ومراجع حتى 70، و4K متاح في Happy Wan Prime منذ 16 ديسمبر 2026 مع HDR اختياري، وكلفته 15 كريديت/ثانية عند 4K. صاحب الريل يطلب التعليق بكلمة try لإرسال الرابط، ولم نعلّق.",
+      "links": [
+        {
+          "label": "Happy Wan على Higgsfield",
+          "url": "https://higgsfield.ai/happy-wan"
+        },
+        {
+          "label": "ربط Higgsfield بـ Claude (MCP)",
+          "url": "https://higgsfield.ai/blog/ai-video-generation-claude-agent-pipeline"
+        },
+        {
+          "label": "دليل برومبتات وأسعار Happy Wan",
+          "url": "https://higgsfield.ai/blog/happy-wan-prompt-guide"
+        }
+      ]
+    },
     {
       "id": "r018",
       "title": "برومبت ومهارة anti-koshary لتنظيف كود الـ Vibe Coding",
