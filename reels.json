@@ -3,6 +3,26 @@
   "updated": "2026-12-19",
   "reels": [
     {
+      "id": "r020",
+      "title": "إخراج أنيميشن AI: تقسيم اللقطات والهولد والسرعة",
+      "owner": "Ali Hadid | AI Creator",
+      "handle": "@alihadid.ai",
+      "url": "https://www.instagram.com/reel/DgXnZJjhbuX/",
+      "savedAt": "2026-12-19",
+      "summary": "تذكير: محمد رضا يبي يسوي سكيل تسوي هذا الإخراج. بعد تثبيت ستايل الأنيميشن، سرّ إزالة مظهر AI هو كتابة الحركة بثلاث قواعد: ١) الإخراج: قسّم المشهد لعدة لقطات وولّد كل لقطة لوحدها ثم اجمعها بالمونتاج، مثل إنسرت لليد، كراش زوم لحظة الضربة، وزاوية من تحت لتبدو الشخصية أضخم وأقوى، مع القص بنص الحركة لا بعدها. مثال: Insert shot: her fist hits the dough, flour bursts up. ٢) الهولد: وقفة قصيرة بعد الحركة تعطي وزنًا وتخلي العين تلقط ما حدث. مثال: She turns to the bell and freezes for half a second. ٣) السرعة: حسب مزاج المشهد وطباع الشخصية؛ العاطفي بطيء، اللعب سريع ومرح، الخجول خطوات صغيرة بطيئة وكتفين منحنيين ورأس نازل، والمتوتر حركته حادة. مثال: Shy walk: small slow steps, shoulders curled in, head down. قبل أي برومبت حدّد مزاج المشهد وطباع الشخصيات. يمشي مع Google Flow وأي موديل فيديو. صاحب الريل جهّز برومبت يساعد بهذه العملية ويُرسله لمن يعلّق أي تعليق؛ لم يُعلَّق عليه بعد.",
+      "important": "تذكير: محمد رضا يبي يسوي سكيل تسوي هذا الإخراج",
+      "links": [
+        {
+          "label": "Google Flow — صفحة Google الرسمية",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+        },
+        {
+          "label": "قناة علي حديد المجانية للملفات والأنظمة (تيليجرام)",
+          "url": "https://t.me/joinchat/xwOYbJlK4IxkZGRk"
+        }
+      ]
+    },
+    {
       "id": "r019",
       "title": "Happy Wan على Higgsfield: فيديو 4K من تصوير آيفون عادي",
       "owner": "Bad Decisions Studio",
