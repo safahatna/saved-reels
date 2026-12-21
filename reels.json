@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "reels": [
+    {
+      "id": "r021",
+      "title": "سبع إضافات تقوّي Muse: تصميم وبحث وفيديو وتفكير وبرمجة",
+      "owner": "StapX | ستابكس",
+      "handle": "@stapx.sa",
+      "url": "https://www.instagram.com/reel/Dg97kGDPsD5/",
+      "savedAt": "2026-12-21",
+      "summary": "سبع إضافات جرّبها صاحب الريل على Muse: 1) UI/UX Pro Max للتصميم — أساليب ولوحات ألوان جاهزة ودعم عربي RTL. 2) Scrapling لاسترجاع البيانات من المواقع حتى بعد تغيير تخطيطها. 3) Parallel MCP لجلب صفحات كثيرة دفعة واحدة مجانًا. 4) Video Prompt لكتابة برومبت فيديو من ستة أجزاء والتحقق من كل إطار. 5) Concat لقصّ فيديو كامل بخمسين أداة بدون واجهة. 6) nuwa-skill لتحويل طريقة تفكير أي خبير إلى إطار قرارات جاهز. 7) Ponytail لكتابة أصغر حل برمجي يشتغل بدون كود زائد. صاحب الريل يرسل القائمة كاملة لمن يعلّق «مهارات» — لم يُعلَّق، والروابط هنا جُمعت مباشرة.",
+      "important": "القائمة كاملة عند صاحب الريل بتعليق «مهارات»؛ الروابط السبعة هنا مجمعة مباشرة من مصادرها.",
+      "links": [
+        {
+          "label": "UI/UX Pro Max — GitHub",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+        },
+        {
+          "label": "Scrapling — GitHub",
+          "url": "https://github.com/D4Vinci/Scrapling"
+        },
+        {
+          "label": "Parallel MCP — GitHub",
+          "url": "https://github.com/parallel-web/search-mcp"
+        },
+        {
+          "label": "Video Prompt — GitHub",
+          "url": "https://github.com/masonmosen/muse-video-prompt-skill"
+        },
+        {
+          "label": "Concat — GitHub",
+          "url": "https://github.com/jub0t/Concat"
+        },
+        {
+          "label": "nuwa-skill — GitHub",
+          "url": "https://github.com/alchaincyf/nuwa-skill"
+        },
+        {
+          "label": "Ponytail — GitHub",
+          "url": "https://github.com/DietrichGebert/ponytail"
+        }
+      ]
+    },
     {
       "id": "r020",
       "title": "إخراج أنيميشن AI: تقسيم اللقطات والهولد والسرعة",
